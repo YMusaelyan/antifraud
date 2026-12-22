@@ -1,0 +1,24 @@
+{
+  "chosen": "linear",
+  "train": 153334,
+  "excluded_train": 46666,
+  "excluded_val": 46666,
+  "test_n": 200000,
+  "test_positives": 1035,
+  "delta_ci": [
+    -155917.5,
+    77704.99999999997
+  ],
+  "replay_reviews": 2880,
+  "replay_cost": 6821800,
+  "risk_mean_before": 0.28548236208698863,
+  "risk_mean_after": 0.42815101292863966,
+  "retrain": {
+    "old_cost": 16197100,
+    "new_cost": 16034100,
+    "decision": "retain: candidate service gate not measured"
+  },
+  "machine": "Windows-10-10.0.19045-SP0",
+  "data_sha256": "da3a6a61285a4742f9bca671491808fc63c3acdbad2a60a78d698254b716ca6b",
+  "code_sha256": "adfb80d8900af872e87cb9264d72ac7f4e59db6ab484f40c308d788048ca681b"
+}

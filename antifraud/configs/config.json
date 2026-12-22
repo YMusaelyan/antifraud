@@ -1,0 +1,1 @@
+{"seed":2026,"monthly_orders":200000,"review_limit":3000,"fn_cost":8000,"fp_cost":150,"peak_rps":50,"label_days":7,"p95_limit_ms":100}

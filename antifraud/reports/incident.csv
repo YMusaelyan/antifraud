@@ -1,0 +1,5 @@
+stage,n,fraction,window,errors,rollback,active
+shadow,1000.0,,,,,
+canary,,0.1,,,,
+,1000.0,,0.0,20.0,False,boost-v1
+,1000.0,,1.0,20.0,True,linear-v1
